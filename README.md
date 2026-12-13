@@ -374,7 +374,9 @@ To contribute: (Please note the project is in an early stage, and currently does
 3. If applicable, add tests for your changes
 4. **Submit a pull request** with a clear description of your work
 
-Before submitting, please review our [Code of Conduct](./CODE_OF_CONDUCT.md) and [Contribution Guidelines](./CONTRIBUTING.md).
+Before submitting, please review our [Code of Conduct](./CODE_OF_CONDUCT.md) and
+[Contribution Guidelines](./CONTRIBUTING.md). Please report security
+vulnerabilities privately as described in our [Security Policy](./SECURITY.md).
 
 > Found a bug or have an idea? Open an issue — let’s talk!
 

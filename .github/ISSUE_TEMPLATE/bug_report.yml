@@ -1,0 +1,45 @@
+name: Bug report
+description: Report a reproducible problem with NaviFS
+title: "[Bug]: "
+labels: [ "bug" ]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For security vulnerabilities, do not file a public issue. See [SECURITY.md](https://github.com/Mirasaki-OSS/navi-fs/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: NaviFS version
+      description: Include the release or commit you are using.
+      placeholder: "2.0.0-alpha.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include your operating system and Node.js or Docker version, as applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide a minimal sequence of steps and a sanitized configuration if relevant.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include relevant logs, with credentials and sensitive paths removed.
+    validations:
+      required: true
