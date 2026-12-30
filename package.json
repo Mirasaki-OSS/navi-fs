@@ -43,7 +43,7 @@
   "dependencies": {
     "archiver": "^8.0.0",
     "body-parser": "^2.4.0",
-    "cls-rtracer": "^2.6.4",
+    "cls-rtracer": "^3.0.0",
     "compression": "^1.8.2",
     "express": "^5.3.0",
     "js-yaml": "^5.5.0",
